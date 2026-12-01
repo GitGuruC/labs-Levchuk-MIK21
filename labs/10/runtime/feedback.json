@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2026-12-01T14:01:40Z",
+    "actor": "video_editor",
+    "query": "тягучий подклад хоррор",
+    "selected_track_id": "TRK-016",
+    "action": "selected_for_timeline",
+    "proposed_synonym": "дарк-эмбиент -> мрачный",
+    "curator_review_status": "pending"
+  }
+]

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+  <style>
+    .box { fill: #f4f7fb; stroke: #2c4d75; stroke-width: 2; rx: 8; }
+    .fb-box { fill: #fff8e7; stroke: #b87a00; stroke-width: 2; stroke-dasharray: 5,3; rx: 8; }
+    .err-box { fill: #fdecea; stroke: #b71c1c; stroke-width: 2; rx: 8; }
+    .db-box { fill: #eef7ee; stroke: #2e7d32; stroke-width: 2; rx: 8; }
+    .title { font: bold 18px sans-serif; fill: #1a2b42; }
+    .label { font: bold 13px sans-serif; fill: #1a2b42; text-anchor: middle; }
+    .sub { font: 11px sans-serif; fill: #4a5568; text-anchor: middle; }
+    .arrow { stroke: #2c4d75; stroke-width: 2; fill: none; marker-end: url(#m); }
+    .fb-arrow { stroke: #b87a00; stroke-width: 2; stroke-dasharray: 5,3; fill: none; marker-end: url(#m); }
+  </style>
+  <defs>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2c4d75" />
+    </marker>
+  </defs>
+  <text x="24" y="34" class="title">Архитектура Alpha-версии: Поиск аудио-ассетов (ADR-01)</text>
+
+  <!-- Ряд 1: Основной поток -->
+  <rect x="24" y="65" width="150" height="64" class="box"/>
+  <text x="99" y="93" class="label">1. JSON-запрос</text>
+  <text x="99" y="112" class="sub">query, top_k=3</text>
+
+  <rect x="214" y="65" width="160" height="64" class="box"/>
+  <text x="294" y="93" class="label">2. Валидация</text>
+  <text x="294" y="112" class="sub">тип, длина 1..200</text>
+
+  <rect x="414" y="65" width="175" height="64" class="box"/>
+  <text x="501" y="93" class="label">3. Словарь v1.0</text>
+  <text x="501" y="112" class="sub">1.0-montage-slang</text>
+
+  <rect x="629" y="65" width="175" height="64" class="box"/>
+  <text x="716" y="93" class="label">4. TF-IDF Модель</text>
+  <text x="716" y="112" class="sub">замороженный train-IDF</text>
+
+  <!-- Ряд 2: Ошибка, Fallback, Фильтр и Выдача -->
+  <rect x="214" y="185" width="160" height="60" class="err-box"/>
+  <text x="294" y="211" class="label">HTTP 400 Error</text>
+  <text x="294" y="229" class="sub">invalid_input</text>
+
+  <rect x="414" y="185" width="175" height="60" class="fb-box"/>
+  <text x="501" y="211" class="label">Резервный путь</text>
+  <text x="501" y="229" class="sub">status=fallback (без словаря)</text>
+
+  <rect x="629" y="185" width="175" height="60" class="box"/>
+  <text x="716" y="211" class="label">5. Фильтр допуска</text>
+  <text x="716" y="229" class="sub">rights=cleared, без test</text>
+
+  <!-- Ряд 3: Выдача, Человек, Журналы -->
+  <rect x="629" y="305" width="175" height="64" class="box"/>
+  <text x="716" y="333" class="label">6. Top-3 JSON</text>
+  <text x="716" y="352" class="sub">карточки + matched_tokens</text>
+
+  <rect x="414" y="305" width="175" height="64" class="db-box"/>
+  <text x="501" y="333" class="label">7. Решение человека</text>
+  <text x="501" y="352" class="sub">выбор / feedback.json</text>
+
+  <rect x="214" y="305" width="160" height="64" class="db-box"/>
+  <text x="294" y="333" class="label">Журнал аудита</text>
+  <text x="294" y="352" class="sub">audit.log.jsonl</text>
+
+  <!-- Стрелки -->
+  <line x1="174" y1="97" x2="214" y2="97" class="arrow"/>
+  <line x1="374" y1="97" x2="414" y2="97" class="arrow"/>
+  <line x1="589" y1="97" x2="629" y2="97" class="arrow"/>
+  <line x1="294" y1="129" x2="294" y2="185" class="arrow"/>
+  <line x1="501" y1="129" x2="501" y2="185" class="fb-arrow"/>
+  <path d="M589,215 L609,215 L609,112 L629,112" class="fb-arrow"/>
+  <line x1="716" y1="129" x2="716" y2="185" class="arrow"/>
+  <line x1="716" y1="245" x2="716" y2="305" class="arrow"/>
+  <line x1="629" y1="337" x2="589" y2="337" class="arrow"/>
+  <line x1="414" y1="337" x2="374" y2="337" class="arrow"/>
+</svg>

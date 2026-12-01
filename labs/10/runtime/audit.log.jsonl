@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-01T14:01:40Z", "status": "ok", "engine": "tfidf+lexicon", "query": "тягучий подклад хоррор", "normalized_query": "тягучий пэд мрачный", "hits_count": 3, "top_track": "TRK-016", "latency_ms": 0.142}
+{"timestamp": "2026-12-01T14:01:40Z", "status": "fallback", "engine": "tfidf_fallback", "query": "мрачный синтезатор бас", "normalized_query": "мрачный синтезатор бас", "hits_count": 3, "top_track": "TRK-016", "latency_ms": 0.11}
+{"timestamp": "2026-12-01T14:01:40Z", "status": "no_matches", "engine": "tfidf+lexicon", "query": "оперный хор барокко", "normalized_query": "оперный хор барокко", "hits_count": 0, "top_track": null, "latency_ms": 0.044}
+{"timestamp": "2026-12-01T14:01:40Z", "status": "error", "reason": "empty_or_non_string"}
