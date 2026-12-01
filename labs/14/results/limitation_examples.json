@@ -1,0 +1,118 @@
+[
+  {
+    "case_id": "LIM-01",
+    "category": "unknown_language",
+    "description": "Англоязычный запрос вне русскоязычного словаря и корпуса",
+    "mode": "normal (tfidf+lexicon)",
+    "query": "dark ambient synth",
+    "normalized_query": "dark ambient synth",
+    "http_status": 200,
+    "status": "no_matches",
+    "top_results": []
+  },
+  {
+    "case_id": "LIM-02",
+    "category": "fallback_slang_loss",
+    "description": "Профессиональный сленг монтажёра при отключении словаря (--simulate-failure)",
+    "mode": "fallback (tfidf)",
+    "query": "тягучий подклад хоррор",
+    "normalized_query": "тягучий подклад хоррор",
+    "http_status": 200,
+    "status": "fallback",
+    "top_results": []
+  },
+  {
+    "case_id": "LIM-03",
+    "category": "negation_blindness",
+    "description": "Отрицание «не»: мешок слов игнорирует частицу и выводит мрачные синтезаторы в топ",
+    "mode": "normal (tfidf+lexicon)",
+    "query": "не мрачный синтезатор бас",
+    "normalized_query": "не мрачный синтезатор бас",
+    "http_status": 200,
+    "status": "ok",
+    "top_results": [
+      {
+        "track_id": "TRK-016",
+        "category": "ambient",
+        "mood": "dark",
+        "score": 0.692993,
+        "matched_tokens": [
+          "бас",
+          "мрачный",
+          "синтезатор"
+        ]
+      },
+      {
+        "track_id": "TRK-001",
+        "category": "ambient",
+        "mood": "dark",
+        "score": 0.470267,
+        "matched_tokens": [
+          "бас",
+          "мрачный",
+          "синтезатор"
+        ]
+      },
+      {
+        "track_id": "TRK-019",
+        "category": "hiphop",
+        "mood": "dark",
+        "score": 0.412033,
+        "matched_tokens": [
+          "бас",
+          "мрачный"
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "LIM-04",
+    "category": "morphology_inflection",
+    "description": "Косвенный падеж/множественное число без лемматизации («хорроры», «синты»)",
+    "mode": "normal (tfidf+lexicon)",
+    "query": "тягучие подклады хорроров",
+    "normalized_query": "тягучие подклады хорроров",
+    "http_status": 200,
+    "status": "no_matches",
+    "top_results": []
+  },
+  {
+    "case_id": "LIM-05",
+    "category": "incomplete_synonym_coverage",
+    "description": "Синоним переведён, но целевой трек в validation описан другим эпитетом (Q-11)",
+    "mode": "normal (tfidf+lexicon)",
+    "query": "драйв танцпол синт",
+    "normalized_query": "драйв танцевальный синтезатор",
+    "http_status": 200,
+    "status": "ok",
+    "top_results": [
+      {
+        "track_id": "TRK-012",
+        "category": "techno",
+        "mood": "bright",
+        "score": 0.298638,
+        "matched_tokens": [
+          "танцевальный"
+        ]
+      },
+      {
+        "track_id": "TRK-016",
+        "category": "ambient",
+        "mood": "dark",
+        "score": 0.205837,
+        "matched_tokens": [
+          "синтезатор"
+        ]
+      },
+      {
+        "track_id": "TRK-018",
+        "category": "ambient",
+        "mood": "bright",
+        "score": 0.195917,
+        "matched_tokens": [
+          "синтезатор"
+        ]
+      }
+    ]
+  }
+]
