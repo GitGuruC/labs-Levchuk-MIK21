@@ -1,0 +1,96 @@
+{
+  "experiment_id": "E01",
+  "idf_sha256": "f1862f8de7c2df0f252a228a5230a7dfb8f682f508d24d3fa7b3db51bdd79617",
+  "validation_baseline": [
+    {
+      "segment": "literal",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.8436,
+      "mean_recall_at_3": 1.0,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "synonym",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.0346,
+      "mean_recall_at_3": 0.0,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "all",
+      "queries_count": 14,
+      "mean_ndcg_at_3": 0.4391,
+      "mean_recall_at_3": 0.5,
+      "unauthorized_total": 0
+    }
+  ],
+  "validation_candidate": [
+    {
+      "segment": "literal",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.8436,
+      "mean_recall_at_3": 1.0,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "synonym",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.8053,
+      "mean_recall_at_3": 0.8571,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "all",
+      "queries_count": 14,
+      "mean_ndcg_at_3": 0.8244,
+      "mean_recall_at_3": 0.9286,
+      "unauthorized_total": 0
+    }
+  ],
+  "test_baseline": [
+    {
+      "segment": "literal",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.7872,
+      "mean_recall_at_3": 1.0,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "synonym",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.3895,
+      "mean_recall_at_3": 0.5714,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "all",
+      "queries_count": 14,
+      "mean_ndcg_at_3": 0.5883,
+      "mean_recall_at_3": 0.7857,
+      "unauthorized_total": 0
+    }
+  ],
+  "test_candidate": [
+    {
+      "segment": "literal",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.7872,
+      "mean_recall_at_3": 1.0,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "synonym",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.7143,
+      "mean_recall_at_3": 0.8571,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "all",
+      "queries_count": 14,
+      "mean_ndcg_at_3": 0.7507,
+      "mean_recall_at_3": 0.9286,
+      "unauthorized_total": 0
+    }
+  ]
+}

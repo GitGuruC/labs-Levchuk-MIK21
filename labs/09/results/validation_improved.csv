@@ -1,0 +1,4 @@
+segment,queries_count,mean_ndcg_at_3,mean_recall_at_3,unauthorized_total
+literal,7,0.8436,1.0,0
+synonym,7,0.8053,0.8571,0
+all,14,0.8244,0.9286,0

@@ -1,0 +1,20 @@
+{
+  "run_timestamp_utc": "2026-12-01T13:32:07Z",
+  "author": "Автор проекта",
+  "python_version": "3.12.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "idf_sha256": "f1862f8de7c2df0f252a228a5230a7dfb8f682f508d24d3fa7b3db51bdd79617",
+  "lexicon_sha256": "df76296092913566adc6a1eb3921e38296aba1584024f95a5b86f47d83280f93",
+  "config": {
+    "experiment_id": "E01",
+    "baseline_model": "tfidf",
+    "candidate_model": "tfidf+lexicon",
+    "data_version": "1.0-audio-assets",
+    "lexicon_version": "1.0-montage-slang",
+    "random_seed": 42,
+    "top_k": 3,
+    "selection_split": "validation",
+    "final_split": "test",
+    "changed_factor": "query_token_normalization_only"
+  }
+}

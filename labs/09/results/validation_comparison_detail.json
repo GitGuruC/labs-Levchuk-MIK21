@@ -1,0 +1,360 @@
+[
+  {
+    "query_id": "Q-01",
+    "segment": "literal",
+    "category": "ambient",
+    "query": "мрачный синтезатор бас",
+    "normalized_query": "мрачный синтезатор бас",
+    "baseline_hits": [
+      "TRK-016",
+      "TRK-019",
+      "TRK-025"
+    ],
+    "candidate_hits": [
+      "TRK-016",
+      "TRK-019",
+      "TRK-025"
+    ],
+    "baseline_grades": [
+      2,
+      1,
+      1
+    ],
+    "candidate_grades": [
+      2,
+      1,
+      1
+    ],
+    "baseline_ndcg": 1.0,
+    "candidate_ndcg": 1.0,
+    "delta_ndcg": 0.0,
+    "baseline_recall": 1.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-02",
+    "segment": "literal",
+    "category": "hiphop",
+    "query": "расслабленный лоуфай бит",
+    "normalized_query": "расслабленный лоуфай бит",
+    "baseline_hits": [
+      "TRK-020",
+      "TRK-019",
+      "TRK-021"
+    ],
+    "candidate_hits": [
+      "TRK-020",
+      "TRK-019",
+      "TRK-021"
+    ],
+    "baseline_grades": [
+      2,
+      1,
+      1
+    ],
+    "candidate_grades": [
+      2,
+      1,
+      1
+    ],
+    "baseline_ndcg": 1.0,
+    "candidate_ndcg": 1.0,
+    "delta_ndcg": 0.0,
+    "baseline_recall": 1.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-03",
+    "segment": "literal",
+    "category": "cinematic",
+    "query": "тревожный оркестровый саундтрек",
+    "normalized_query": "тревожный оркестровый саундтрек",
+    "baseline_hits": [
+      "TRK-022"
+    ],
+    "candidate_hits": [
+      "TRK-022"
+    ],
+    "baseline_grades": [
+      2
+    ],
+    "candidate_grades": [
+      2
+    ],
+    "baseline_ndcg": 0.7262,
+    "candidate_ndcg": 0.7262,
+    "delta_ndcg": 0.0,
+    "baseline_recall": 1.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-04",
+    "segment": "literal",
+    "category": "techno",
+    "query": "быстрый мелодичный арпеджиатор",
+    "normalized_query": "быстрый мелодичный арпеджиатор",
+    "baseline_hits": [
+      "TRK-027",
+      "TRK-030"
+    ],
+    "candidate_hits": [
+      "TRK-027",
+      "TRK-030"
+    ],
+    "baseline_grades": [
+      2,
+      1
+    ],
+    "candidate_grades": [
+      2,
+      1
+    ],
+    "baseline_ndcg": 0.879,
+    "candidate_ndcg": 0.879,
+    "delta_ndcg": 0.0,
+    "baseline_recall": 1.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-05",
+    "segment": "literal",
+    "category": "folk",
+    "query": "звонкое банджо радостная",
+    "normalized_query": "звонкое банджо радостная",
+    "baseline_hits": [
+      "TRK-030"
+    ],
+    "candidate_hits": [
+      "TRK-030"
+    ],
+    "baseline_grades": [
+      2
+    ],
+    "candidate_grades": [
+      2
+    ],
+    "baseline_ndcg": 0.7262,
+    "candidate_ndcg": 0.7262,
+    "delta_ndcg": 0.0,
+    "baseline_recall": 1.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-06",
+    "segment": "literal",
+    "category": "ambient",
+    "query": "спокойный эмбиент электропиано",
+    "normalized_query": "спокойный эмбиент электропиано",
+    "baseline_hits": [
+      "TRK-017"
+    ],
+    "candidate_hits": [
+      "TRK-017"
+    ],
+    "baseline_grades": [
+      2
+    ],
+    "candidate_grades": [
+      2
+    ],
+    "baseline_ndcg": 0.7262,
+    "candidate_ndcg": 0.7262,
+    "delta_ndcg": 0.0,
+    "baseline_recall": 1.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-07",
+    "segment": "literal",
+    "category": "cinematic",
+    "query": "нежная акустическая гитара кинотема",
+    "normalized_query": "нежная акустическая гитара кинотема",
+    "baseline_hits": [
+      "TRK-023",
+      "TRK-030",
+      "TRK-029"
+    ],
+    "candidate_hits": [
+      "TRK-023",
+      "TRK-030",
+      "TRK-029"
+    ],
+    "baseline_grades": [
+      2,
+      0,
+      1
+    ],
+    "candidate_grades": [
+      2,
+      0,
+      1
+    ],
+    "baseline_ndcg": 0.8473,
+    "candidate_ndcg": 0.8473,
+    "delta_ndcg": 0.0,
+    "baseline_recall": 1.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-08",
+    "segment": "synonym",
+    "category": "ambient",
+    "query": "тягучий подклад хоррор",
+    "normalized_query": "тягучий пэд мрачный",
+    "baseline_hits": [],
+    "candidate_hits": [
+      "TRK-016",
+      "TRK-017",
+      "TRK-022"
+    ],
+    "baseline_grades": [],
+    "candidate_grades": [
+      2,
+      1,
+      1
+    ],
+    "baseline_ndcg": 0.0,
+    "candidate_ndcg": 1.0,
+    "delta_ndcg": 1.0,
+    "baseline_recall": 0.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-09",
+    "segment": "synonym",
+    "category": "hiphop",
+    "query": "чилл кач релакс",
+    "normalized_query": "расслабленный бит спокойный",
+    "baseline_hits": [],
+    "candidate_hits": [
+      "TRK-020",
+      "TRK-019",
+      "TRK-021"
+    ],
+    "baseline_grades": [],
+    "candidate_grades": [
+      2,
+      1,
+      1
+    ],
+    "baseline_ndcg": 0.0,
+    "candidate_ndcg": 1.0,
+    "delta_ndcg": 1.0,
+    "baseline_recall": 0.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-10",
+    "segment": "synonym",
+    "category": "cinematic",
+    "query": "напряжение триллер симфония",
+    "normalized_query": "напряжение тревожный оркестр",
+    "baseline_hits": [],
+    "candidate_hits": [
+      "TRK-022",
+      "TRK-024"
+    ],
+    "baseline_grades": [],
+    "candidate_grades": [
+      2,
+      1
+    ],
+    "baseline_ndcg": 0.0,
+    "candidate_ndcg": 0.879,
+    "delta_ndcg": 0.879,
+    "baseline_recall": 0.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-11",
+    "segment": "synonym",
+    "category": "techno",
+    "query": "драйв танцпол синт",
+    "normalized_query": "драйв танцевальный синтезатор",
+    "baseline_hits": [],
+    "candidate_hits": [
+      "TRK-016",
+      "TRK-018",
+      "TRK-026"
+    ],
+    "baseline_grades": [],
+    "candidate_grades": [
+      0,
+      1,
+      1
+    ],
+    "baseline_ndcg": 0.0,
+    "candidate_ndcg": 0.2738,
+    "delta_ndcg": 0.2738,
+    "baseline_recall": 0.0,
+    "candidate_recall": 0.0
+  },
+  {
+    "query_id": "Q-12",
+    "segment": "synonym",
+    "category": "folk",
+    "query": "кантри веселый перебор",
+    "normalized_query": "банджо радостная перебор",
+    "baseline_hits": [
+      "TRK-028"
+    ],
+    "candidate_hits": [
+      "TRK-030",
+      "TRK-028"
+    ],
+    "baseline_grades": [
+      1
+    ],
+    "candidate_grades": [
+      2,
+      1
+    ],
+    "baseline_ndcg": 0.2421,
+    "candidate_ndcg": 0.879,
+    "delta_ndcg": 0.6369,
+    "baseline_recall": 0.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-13",
+    "segment": "synonym",
+    "category": "ambient",
+    "query": "медитативный родес тишина",
+    "normalized_query": "спокойный электропиано тишина",
+    "baseline_hits": [],
+    "candidate_hits": [
+      "TRK-017"
+    ],
+    "baseline_grades": [],
+    "candidate_grades": [
+      2
+    ],
+    "baseline_ndcg": 0.0,
+    "candidate_ndcg": 0.7262,
+    "delta_ndcg": 0.7262,
+    "baseline_recall": 0.0,
+    "candidate_recall": 1.0
+  },
+  {
+    "query_id": "Q-14",
+    "segment": "synonym",
+    "category": "cinematic",
+    "query": "драма мелодрама пиццикато",
+    "normalized_query": "драма мелодрама струнные",
+    "baseline_hits": [],
+    "candidate_hits": [
+      "TRK-023",
+      "TRK-024"
+    ],
+    "baseline_grades": [],
+    "candidate_grades": [
+      2,
+      1
+    ],
+    "baseline_ndcg": 0.0,
+    "candidate_ndcg": 0.879,
+    "delta_ndcg": 0.879,
+    "baseline_recall": 0.0,
+    "candidate_recall": 1.0
+  }
+]

@@ -1,0 +1,369 @@
+{
+  "test_baseline_summary": [
+    {
+      "segment": "literal",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.7872,
+      "mean_recall_at_3": 1.0,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "synonym",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.3895,
+      "mean_recall_at_3": 0.5714,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "all",
+      "queries_count": 14,
+      "mean_ndcg_at_3": 0.5883,
+      "mean_recall_at_3": 0.7857,
+      "unauthorized_total": 0
+    }
+  ],
+  "test_candidate_summary": [
+    {
+      "segment": "literal",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.7872,
+      "mean_recall_at_3": 1.0,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "synonym",
+      "queries_count": 7,
+      "mean_ndcg_at_3": 0.7143,
+      "mean_recall_at_3": 0.8571,
+      "unauthorized_total": 0
+    },
+    {
+      "segment": "all",
+      "queries_count": 14,
+      "mean_ndcg_at_3": 0.7507,
+      "mean_recall_at_3": 0.9286,
+      "unauthorized_total": 0
+    }
+  ],
+  "test_candidate_queries": [
+    {
+      "query_id": "T-01",
+      "segment": "literal",
+      "category": "ambient",
+      "query": "темный космический синтезатор",
+      "normalized_query": "темный космический синтезатор",
+      "target": "ambient / dark",
+      "retrieved_ids": [
+        "TRK-031",
+        "TRK-041",
+        "TRK-033"
+      ],
+      "scores": [
+        0.678146,
+        0.195917,
+        0.190479
+      ],
+      "grades": [
+        2,
+        0,
+        1
+      ],
+      "ndcg_at_3": 0.8473,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-02",
+      "segment": "literal",
+      "category": "hiphop",
+      "query": "уютный лоуфай инструментал",
+      "normalized_query": "уютный лоуфай инструментал",
+      "target": "hiphop / calm",
+      "retrieved_ids": [
+        "TRK-035"
+      ],
+      "scores": [
+        0.687101
+      ],
+      "grades": [
+        2
+      ],
+      "ndcg_at_3": 0.7262,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-03",
+      "segment": "literal",
+      "category": "cinematic",
+      "query": "тревожные виолончели саспенс",
+      "normalized_query": "тревожные виолончели саспенс",
+      "target": "cinematic / dark",
+      "retrieved_ids": [
+        "TRK-037"
+      ],
+      "scores": [
+        0.602585
+      ],
+      "grades": [
+        2
+      ],
+      "ndcg_at_3": 0.7262,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-04",
+      "segment": "literal",
+      "category": "techno",
+      "query": "быстрый танцевальный техно",
+      "normalized_query": "быстрый танцевальный техно",
+      "target": "techno / bright",
+      "retrieved_ids": [
+        "TRK-042",
+        "TRK-045"
+      ],
+      "scores": [
+        0.683546,
+        0.315927
+      ],
+      "grades": [
+        2,
+        1
+      ],
+      "ndcg_at_3": 0.879,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-05",
+      "segment": "literal",
+      "category": "folk",
+      "query": "радостный быстрый банджо",
+      "normalized_query": "радостный быстрый банджо",
+      "target": "folk / bright",
+      "retrieved_ids": [
+        "TRK-045",
+        "TRK-042"
+      ],
+      "scores": [
+        0.734928,
+        0.293839
+      ],
+      "grades": [
+        2,
+        1
+      ],
+      "ndcg_at_3": 0.879,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-06",
+      "segment": "literal",
+      "category": "ambient",
+      "query": "спокойный воздушный пэд",
+      "normalized_query": "спокойный воздушный пэд",
+      "target": "ambient / calm",
+      "retrieved_ids": [
+        "TRK-032"
+      ],
+      "scores": [
+        0.707107
+      ],
+      "grades": [
+        2
+      ],
+      "ndcg_at_3": 0.7262,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-07",
+      "segment": "literal",
+      "category": "cinematic",
+      "query": "нежная кинотема струнные",
+      "normalized_query": "нежная кинотема струнные",
+      "target": "cinematic / calm",
+      "retrieved_ids": [
+        "TRK-038"
+      ],
+      "scores": [
+        0.717171
+      ],
+      "grades": [
+        2
+      ],
+      "ndcg_at_3": 0.7262,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-08",
+      "segment": "synonym",
+      "category": "ambient",
+      "query": "хоррор синт гул",
+      "normalized_query": "мрачный синтезатор гул",
+      "target": "ambient / dark",
+      "retrieved_ids": [
+        "TRK-031",
+        "TRK-037",
+        "TRK-040"
+      ],
+      "scores": [
+        0.619782,
+        0.406799,
+        0.323515
+      ],
+      "grades": [
+        2,
+        1,
+        1
+      ],
+      "ndcg_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-09",
+      "segment": "synonym",
+      "category": "hiphop",
+      "query": "чилл кач бас",
+      "normalized_query": "расслабленный бит бас",
+      "target": "hiphop / calm",
+      "retrieved_ids": [
+        "TRK-034",
+        "TRK-040",
+        "TRK-035"
+      ],
+      "scores": [
+        0.393717,
+        0.178447,
+        0.147719
+      ],
+      "grades": [
+        1,
+        0,
+        2
+      ],
+      "ndcg_at_3": 0.6052,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-10",
+      "segment": "synonym",
+      "category": "cinematic",
+      "query": "триллер симфония напряжение",
+      "normalized_query": "тревожный оркестр напряжение",
+      "target": "cinematic / dark",
+      "retrieved_ids": [
+        "TRK-039"
+      ],
+      "scores": [
+        0.353553
+      ],
+      "grades": [
+        1
+      ],
+      "ndcg_at_3": 0.2421,
+      "recall_at_3": 0.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-11",
+      "segment": "synonym",
+      "category": "techno",
+      "query": "танцпол арпеджиатор синт",
+      "normalized_query": "танцевальный арпеджиатор синтезатор",
+      "target": "techno / bright",
+      "retrieved_ids": [
+        "TRK-042",
+        "TRK-031",
+        "TRK-041"
+      ],
+      "scores": [
+        0.653708,
+        0.173405,
+        0.151624
+      ],
+      "grades": [
+        2,
+        0,
+        1
+      ],
+      "ndcg_at_3": 0.8473,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-12",
+      "segment": "synonym",
+      "category": "folk",
+      "query": "веселый кантри ритм",
+      "normalized_query": "радостная банджо ритм",
+      "target": "folk / bright",
+      "retrieved_ids": [
+        "TRK-045",
+        "TRK-036"
+      ],
+      "scores": [
+        0.524828,
+        0.141923
+      ],
+      "grades": [
+        2,
+        1
+      ],
+      "ndcg_at_3": 0.879,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-13",
+      "segment": "synonym",
+      "category": "ambient",
+      "query": "релакс родес подклад",
+      "normalized_query": "спокойный электропиано пэд",
+      "target": "ambient / calm",
+      "retrieved_ids": [
+        "TRK-032"
+      ],
+      "scores": [
+        0.707107
+      ],
+      "grades": [
+        2
+      ],
+      "ndcg_at_3": 0.7262,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    },
+    {
+      "query_id": "T-14",
+      "segment": "synonym",
+      "category": "cinematic",
+      "query": "пиццикато гитара мелодия",
+      "normalized_query": "струнные гитара мелодия",
+      "target": "cinematic / calm",
+      "retrieved_ids": [
+        "TRK-044",
+        "TRK-038",
+        "TRK-036"
+      ],
+      "scores": [
+        0.486298,
+        0.381477,
+        0.177737
+      ],
+      "grades": [
+        1,
+        2,
+        0
+      ],
+      "ndcg_at_3": 0.7003,
+      "recall_at_3": 1.0,
+      "unauthorized_hits": 0
+    }
+  ]
+}
