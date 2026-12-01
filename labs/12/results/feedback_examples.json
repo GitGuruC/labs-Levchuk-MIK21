@@ -1,0 +1,66 @@
+[
+  {
+    "case": "correction_proposed",
+    "input": {
+      "track_id": "TRK-028",
+      "action": "correct",
+      "actor": "video_editor_demo",
+      "proposed_mood": "bright",
+      "reason": "Трек выдан по запросу про кантри, но звучит минорно (dark), а не весело"
+    },
+    "http_status": 200,
+    "output": {
+      "status": "pending_review",
+      "track_id": "TRK-028",
+      "action": "correct",
+      "actor": "video_editor_demo",
+      "current_mood": "dark",
+      "proposed_mood": "bright",
+      "model_updated": false,
+      "catalog_mutated": false,
+      "message": "Событие передано куратору каталога на ручную проверку; исходный каталог и модель не изменены."
+    }
+  },
+  {
+    "case": "rights_escalation",
+    "input": {
+      "track_id": "TRK-019",
+      "action": "escalate",
+      "actor": "video_editor_demo",
+      "reason": "В описании указан виниловый семпл — требуется проверка очистки прав на семпл"
+    },
+    "http_status": 200,
+    "output": {
+      "status": "pending_review",
+      "track_id": "TRK-019",
+      "action": "escalate",
+      "actor": "video_editor_demo",
+      "current_mood": "dark",
+      "proposed_mood": null,
+      "model_updated": false,
+      "catalog_mutated": false,
+      "message": "Событие передано куратору каталога на ручную проверку; исходный каталог и модель не изменены."
+    }
+  },
+  {
+    "case": "track_selected",
+    "input": {
+      "track_id": "TRK-016",
+      "action": "select",
+      "actor": "video_editor_demo",
+      "reason": "Трек выбран для монтажа сцены"
+    },
+    "http_status": 200,
+    "output": {
+      "status": "recorded",
+      "track_id": "TRK-016",
+      "action": "select",
+      "actor": "video_editor_demo",
+      "current_mood": "dark",
+      "proposed_mood": null,
+      "model_updated": false,
+      "catalog_mutated": false,
+      "message": "Решение пользователя зафиксировано в журнале."
+    }
+  }
+]

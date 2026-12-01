@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360">
+  <style>
+    .box { fill: #f4f7fb; stroke: #2c4d75; stroke-width: 2; rx: 8; }
+    .know { fill: #eef6ff; stroke: #1565c0; stroke-width: 2; rx: 8; }
+    .hitl { fill: #fff8e7; stroke: #b87a00; stroke-width: 2; rx: 8; }
+    .safe { fill: #eef7ee; stroke: #2e7d32; stroke-width: 2; rx: 8; }
+    .title { font: bold 17px sans-serif; fill: #1a2b42; }
+    .label { font: bold 12px sans-serif; fill: #1a2b42; text-anchor: middle; }
+    .sub { font: 11px sans-serif; fill: #4a5568; text-anchor: middle; }
+    .arrow { stroke: #2c4d75; stroke-width: 2; fill: none; marker-end: url(#m); }
+    .dash { stroke: #b87a00; stroke-width: 2; stroke-dasharray: 5,3; fill: none; marker-end: url(#m); }
+  </style>
+  <defs>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2c4d75" />
+    </marker>
+  </defs>
+  <text x="20" y="32" class="title">Поток знаний и Human-in-the-Loop (ЛР 12: Поиск аудио-ассетов)</text>
+
+  <!-- Верхний ряд: Поиск -->
+  <rect x="20" y="60" width="140" height="62" class="box"/>
+  <text x="90" y="87" class="label">1. Запрос query</text>
+  <text x="90" y="105" class="sub">POST /search</text>
+
+  <rect x="195" y="60" width="165" height="62" class="know"/>
+  <text x="277" y="87" class="label">2. Слой знаний</text>
+  <text x="277" y="105" class="sub">lexicon_v1.json</text>
+
+  <rect x="395" y="60" width="165" height="62" class="box"/>
+  <text x="477" y="87" class="label">3. TF-IDF Модель</text>
+  <text x="477" y="105" class="sub">замороженный train-IDF</text>
+
+  <rect x="595" y="60" width="170" height="62" class="know"/>
+  <text x="680" y="87" class="label">4. Фильтр допуска</text>
+  <text x="680" y="105" class="sub">rights_status == cleared</text>
+
+  <rect x="800" y="60" width="160" height="62" class="box"/>
+  <text x="880" y="87" class="label">5. Top-3 + Source</text>
+  <text x="880" y="105" class="sub">matched_tokens, status</text>
+
+  <!-- Нижний ряд: Human-in-the-loop -->
+  <rect x="800" y="210" width="160" height="68" class="hitl"/>
+  <text x="880" y="237" class="label">6. Видеомонтажёр</text>
+  <text x="880" y="255" class="sub">select / reject /</text>
+  <text x="880" y="270" class="sub">correct / escalate</text>
+
+  <rect x="555" y="210" width="200" height="68" class="hitl"/>
+  <text x="655" y="237" class="label">7. POST /feedback</text>
+  <text x="655" y="255" class="sub">status=pending_review</text>
+  <text x="655" y="270" class="sub">model_updated=false</text>
+
+  <rect x="305" y="210" width="205" height="68" class="safe"/>
+  <text x="407" y="237" class="label">8. Журнал событий</text>
+  <text x="407" y="255" class="sub">runtime/feedback_events.jsonl</text>
+  <text x="407" y="270" class="sub">каталог clean не изменён</text>
+
+  <rect x="45" y="210" width="215" height="68" class="safe"/>
+  <text x="152" y="237" class="label">9. Аудит куратором</text>
+  <text x="152" y="255" class="sub">audio_curator_demo</text>
+  <text x="152" y="270" class="sub">новая версия v1.1 при приёме</text>
+
+  <!-- Стрелки -->
+  <line x1="160" y1="91" x2="195" y2="91" class="arrow"/>
+  <line x1="360" y1="91" x2="395" y2="91" class="arrow"/>
+  <line x1="560" y1="91" x2="595" y2="91" class="arrow"/>
+  <line x1="765" y1="91" x2="800" y2="91" class="arrow"/>
+  <line x1="880" y1="122" x2="880" y2="210" class="arrow"/>
+  <line x1="800" y1="244" x2="755" y2="244" class="arrow"/>
+  <line x1="555" y1="244" x2="510" y2="244" class="arrow"/>
+  <line x1="305" y1="244" x2="260" y2="244" class="arrow"/>
+  <path d="M152,210 L152,160 L277,160 L277,122" class="dash"/>
+</svg>
