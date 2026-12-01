@@ -1,0 +1,301 @@
+[
+  {
+    "case": "normal",
+    "input": {
+      "query": "мрачный синтезатор бас"
+    },
+    "http_status": 200,
+    "output": {
+      "status": "ok",
+      "model": "tfidf+lexicon",
+      "model_version": "1.0",
+      "query": "мрачный синтезатор бас",
+      "normalized_query": "мрачный синтезатор бас",
+      "results": [
+        {
+          "track_id": "TRK-016",
+          "category": "ambient",
+          "mood": "dark",
+          "producer": "PR_GAMMA",
+          "score": 0.692993,
+          "matched_tokens": [
+            "бас",
+            "мрачный",
+            "синтезатор"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мрачный синтезатор гулкий космический бас темный атмосферный дрон"
+        },
+        {
+          "track_id": "TRK-001",
+          "category": "ambient",
+          "mood": "dark",
+          "producer": "PR_ALPHA",
+          "score": 0.470267,
+          "matched_tokens": [
+            "бас",
+            "мрачный",
+            "синтезатор"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "глубокий аналоговый синтезатор гулкий бас мрачный космический фон без ударных"
+        },
+        {
+          "track_id": "TRK-019",
+          "category": "hiphop",
+          "mood": "dark",
+          "producer": "PR_DELTA",
+          "score": 0.412033,
+          "matched_tokens": [
+            "бас",
+            "мрачный"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мрачный бит тяжелый виниловый бас медленный андеграунд ритм"
+        }
+      ],
+      "human_decision_required": true
+    }
+  },
+  {
+    "case": "synonym",
+    "input": {
+      "query": "тягучий подклад хоррор"
+    },
+    "http_status": 200,
+    "output": {
+      "status": "ok",
+      "model": "tfidf+lexicon",
+      "model_version": "1.0",
+      "query": "тягучий подклад хоррор",
+      "normalized_query": "тягучий пэд мрачный",
+      "results": [
+        {
+          "track_id": "TRK-016",
+          "category": "ambient",
+          "mood": "dark",
+          "producer": "PR_GAMMA",
+          "score": 0.290231,
+          "matched_tokens": [
+            "мрачный"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мрачный синтезатор гулкий космический бас темный атмосферный дрон"
+        },
+        {
+          "track_id": "TRK-017",
+          "category": "ambient",
+          "mood": "calm",
+          "producer": "PR_DELTA",
+          "score": 0.285388,
+          "matched_tokens": [
+            "пэд"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "спокойный эмбиент мягкое электропиано воздушный пэд для фонового видео"
+        },
+        {
+          "track_id": "TRK-002",
+          "category": "ambient",
+          "mood": "calm",
+          "producer": "PR_ALPHA",
+          "score": 0.255201,
+          "matched_tokens": [
+            "пэд"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мягкое электропиано теплый пэд спокойный воздушный эмбиент для медитации"
+        }
+      ],
+      "human_decision_required": true
+    }
+  },
+  {
+    "case": "partial_synonym",
+    "input": {
+      "query": "драйв танцпол синт"
+    },
+    "http_status": 200,
+    "output": {
+      "status": "ok",
+      "model": "tfidf+lexicon",
+      "model_version": "1.0",
+      "query": "драйв танцпол синт",
+      "normalized_query": "драйв танцевальный синтезатор",
+      "results": [
+        {
+          "track_id": "TRK-012",
+          "category": "techno",
+          "mood": "bright",
+          "producer": "PR_BETA",
+          "score": 0.298638,
+          "matched_tokens": [
+            "танцевальный"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мелодичный арпеджиатор быстрый темп светлые клавишные танцевальный трек"
+        },
+        {
+          "track_id": "TRK-016",
+          "category": "ambient",
+          "mood": "dark",
+          "producer": "PR_GAMMA",
+          "score": 0.205837,
+          "matched_tokens": [
+            "синтезатор"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мрачный синтезатор гулкий космический бас темный атмосферный дрон"
+        },
+        {
+          "track_id": "TRK-018",
+          "category": "ambient",
+          "mood": "bright",
+          "producer": "PR_GAMMA",
+          "score": 0.195917,
+          "matched_tokens": [
+            "синтезатор"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "светлый синтезатор звонкие колокольчики прозрачный утренний фон"
+        }
+      ],
+      "human_decision_required": true
+    }
+  },
+  {
+    "case": "fallback",
+    "input": {
+      "query": "мрачный синтезатор бас",
+      "force_fallback": true
+    },
+    "http_status": 200,
+    "output": {
+      "status": "fallback",
+      "model": "tfidf",
+      "model_version": "1.0",
+      "query": "мрачный синтезатор бас",
+      "normalized_query": "мрачный синтезатор бас",
+      "results": [
+        {
+          "track_id": "TRK-016",
+          "category": "ambient",
+          "mood": "dark",
+          "producer": "PR_GAMMA",
+          "score": 0.692993,
+          "matched_tokens": [
+            "бас",
+            "мрачный",
+            "синтезатор"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мрачный синтезатор гулкий космический бас темный атмосферный дрон"
+        },
+        {
+          "track_id": "TRK-001",
+          "category": "ambient",
+          "mood": "dark",
+          "producer": "PR_ALPHA",
+          "score": 0.470267,
+          "matched_tokens": [
+            "бас",
+            "мрачный",
+            "синтезатор"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "глубокий аналоговый синтезатор гулкий бас мрачный космический фон без ударных"
+        },
+        {
+          "track_id": "TRK-019",
+          "category": "hiphop",
+          "mood": "dark",
+          "producer": "PR_DELTA",
+          "score": 0.412033,
+          "matched_tokens": [
+            "бас",
+            "мрачный"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мрачный бит тяжелый виниловый бас медленный андеграунд ритм"
+        }
+      ],
+      "human_decision_required": true
+    }
+  },
+  {
+    "case": "unknown_language",
+    "input": {
+      "query": "dark ambient synth"
+    },
+    "http_status": 200,
+    "output": {
+      "status": "no_matches",
+      "model": "tfidf+lexicon",
+      "model_version": "1.0",
+      "query": "dark ambient synth",
+      "normalized_query": "dark ambient synth",
+      "results": [],
+      "human_decision_required": true
+    }
+  },
+  {
+    "case": "empty",
+    "input": {
+      "query": "   "
+    },
+    "http_status": 400,
+    "output": {
+      "status": "error",
+      "error_code": "empty_query",
+      "message": "Field 'query' must not be empty after trimming whitespace",
+      "model": "tfidf+lexicon",
+      "model_version": "1.0",
+      "results": [],
+      "human_decision_required": true
+    }
+  },
+  {
+    "case": "too_long",
+    "input": {
+      "query": "синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор синтезатор "
+    },
+    "http_status": 400,
+    "output": {
+      "status": "error",
+      "error_code": "query_too_long",
+      "message": "Query length 274 exceeds limit of 200 characters",
+      "model": "tfidf+lexicon",
+      "model_version": "1.0",
+      "results": [],
+      "human_decision_required": true
+    }
+  },
+  {
+    "case": "bad_type",
+    "input": {
+      "query": 42
+    },
+    "http_status": 400,
+    "output": {
+      "status": "error",
+      "error_code": "query_must_be_string",
+      "message": "Field 'query' is required and must be a string",
+      "model": "tfidf+lexicon",
+      "model_version": "1.0",
+      "results": [],
+      "human_decision_required": true
+    }
+  }
+]

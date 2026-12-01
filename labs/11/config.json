@@ -1,0 +1,14 @@
+{
+  "service_name": "audio-assets-semantic-search",
+  "model": "tfidf+lexicon",
+  "model_version": "1.0",
+  "data_version": "1.0-audio-assets",
+  "lexicon_version": "1.0-montage-slang",
+  "top_k": 3,
+  "max_query_chars": 200,
+  "max_body_bytes": 4096,
+  "allowed_splits": ["train", "validation"],
+  "default_host": "127.0.0.1",
+  "default_port": 8765,
+  "external_api_used": false
+}
