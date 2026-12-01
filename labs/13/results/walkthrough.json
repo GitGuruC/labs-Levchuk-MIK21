@@ -1,0 +1,219 @@
+[
+  {
+    "step": "1. Проверка состояния сервиса",
+    "method": "GET",
+    "path": "/health",
+    "request": null,
+    "http_status": 200,
+    "response": {
+      "status": "healthy",
+      "service": "audio-assets-alpha-demonstrator",
+      "data_version": "1.0-audio-assets",
+      "indexed_tracks": 30,
+      "lexicon_version": "1.0-montage-slang",
+      "simulate_failure": false
+    }
+  },
+  {
+    "step": "2. Штатный запрос со сленгом монтажёра",
+    "method": "POST",
+    "path": "/search",
+    "request": {
+      "query": "тягучий подклад хоррор"
+    },
+    "http_status": 200,
+    "response": {
+      "status": "ok",
+      "model": "tfidf+lexicon",
+      "query": "тягучий подклад хоррор",
+      "normalized_query": "тягучий пэд мрачный",
+      "applied_rules": [
+        {
+          "from": "подклад",
+          "to": "пэд"
+        },
+        {
+          "from": "хоррор",
+          "to": "мрачный"
+        }
+      ],
+      "latency_ms": 0.117,
+      "results": [
+        {
+          "track_id": "TRK-016",
+          "category": "ambient",
+          "mood": "dark",
+          "producer": "PR_GAMMA",
+          "score": 0.290231,
+          "matched_tokens": [
+            "мрачный"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мрачный синтезатор гулкий космический бас темный атмосферный дрон"
+        },
+        {
+          "track_id": "TRK-017",
+          "category": "ambient",
+          "mood": "calm",
+          "producer": "PR_DELTA",
+          "score": 0.285388,
+          "matched_tokens": [
+            "пэд"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "спокойный эмбиент мягкое электропиано воздушный пэд для фонового видео"
+        },
+        {
+          "track_id": "TRK-002",
+          "category": "ambient",
+          "mood": "calm",
+          "producer": "PR_ALPHA",
+          "score": 0.255201,
+          "matched_tokens": [
+            "пэд"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мягкое электропиано теплый пэд спокойный воздушный эмбиент для медитации"
+        }
+      ],
+      "human_decision_required": true
+    }
+  },
+  {
+    "step": "3. Выбор трека пользователем (HITL)",
+    "method": "POST",
+    "path": "/feedback",
+    "request": {
+      "track_id": "TRK-016",
+      "action": "select",
+      "actor": "video_editor_demo"
+    },
+    "http_status": 200,
+    "response": {
+      "status": "recorded",
+      "track_id": "TRK-016",
+      "action": "select",
+      "actor": "video_editor_demo",
+      "model_updated": false
+    }
+  },
+  {
+    "step": "4. Ошибка ввода: пустая строка (HTTP 400)",
+    "method": "POST",
+    "path": "/search",
+    "request": {
+      "query": "   "
+    },
+    "http_status": 400,
+    "response": {
+      "status": "error",
+      "error_code": "empty_query",
+      "results": []
+    }
+  },
+  {
+    "step": "5. Неизвестный язык запроса (no_matches)",
+    "method": "POST",
+    "path": "/search",
+    "request": {
+      "query": "dark ambient synth"
+    },
+    "http_status": 200,
+    "response": {
+      "status": "no_matches",
+      "model": "tfidf+lexicon",
+      "query": "dark ambient synth",
+      "normalized_query": "dark ambient synth",
+      "applied_rules": [],
+      "latency_ms": 0.041,
+      "results": [],
+      "human_decision_required": true
+    }
+  },
+  {
+    "step": "6. Контролируемый отказ словаря (fallback)",
+    "method": "POST",
+    "path": "/search",
+    "request": {
+      "query": "мрачный синтезатор бас"
+    },
+    "http_status": 200,
+    "response": {
+      "status": "fallback",
+      "model": "tfidf",
+      "query": "мрачный синтезатор бас",
+      "normalized_query": "мрачный синтезатор бас",
+      "applied_rules": [],
+      "latency_ms": 0.107,
+      "results": [
+        {
+          "track_id": "TRK-016",
+          "category": "ambient",
+          "mood": "dark",
+          "producer": "PR_GAMMA",
+          "score": 0.692993,
+          "matched_tokens": [
+            "бас",
+            "мрачный",
+            "синтезатор"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мрачный синтезатор гулкий космический бас темный атмосферный дрон"
+        },
+        {
+          "track_id": "TRK-001",
+          "category": "ambient",
+          "mood": "dark",
+          "producer": "PR_ALPHA",
+          "score": 0.470267,
+          "matched_tokens": [
+            "бас",
+            "мрачный",
+            "синтезатор"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "глубокий аналоговый синтезатор гулкий бас мрачный космический фон без ударных"
+        },
+        {
+          "track_id": "TRK-019",
+          "category": "hiphop",
+          "mood": "dark",
+          "producer": "PR_DELTA",
+          "score": 0.412033,
+          "matched_tokens": [
+            "бас",
+            "мрачный"
+          ],
+          "source": "catalog:1.0-audio-assets",
+          "rights_status": "cleared",
+          "description": "мрачный бит тяжелый виниловый бас медленный андеграунд ритм"
+        }
+      ],
+      "human_decision_required": true
+    }
+  },
+  {
+    "step": "7. Потеря сленгового запроса в fallback",
+    "method": "POST",
+    "path": "/search",
+    "request": {
+      "query": "тягучий подклад хоррор"
+    },
+    "http_status": 200,
+    "response": {
+      "status": "fallback",
+      "model": "tfidf",
+      "query": "тягучий подклад хоррор",
+      "normalized_query": "тягучий подклад хоррор",
+      "applied_rules": [],
+      "latency_ms": 0.026,
+      "results": [],
+      "human_decision_required": true
+    }
+  }
+]

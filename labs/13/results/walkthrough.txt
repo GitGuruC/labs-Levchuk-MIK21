@@ -1,0 +1,29 @@
+=== ПРОТОКОЛ END-TO-END ДЕМОНСТРАЦИИ ALPHA (ЛР 13) ===
+
+[1. Проверка состояния сервиса]
+  -> GET /health | body=null
+  <- HTTP 200 | status=healthy, model_updated=None
+
+[2. Штатный запрос со сленгом монтажёра]
+  -> POST /search | body={"query": "тягучий подклад хоррор"}
+  <- HTTP 200 | status=ok, tracks=['TRK-016', 'TRK-017', 'TRK-002']
+
+[3. Выбор трека пользователем (HITL)]
+  -> POST /feedback | body={"track_id": "TRK-016", "action": "select", "actor": "video_editor_demo"}
+  <- HTTP 200 | status=recorded, model_updated=False
+
+[4. Ошибка ввода: пустая строка (HTTP 400)]
+  -> POST /search | body={"query": "   "}
+  <- HTTP 400 | status=error, tracks=[]
+
+[5. Неизвестный язык запроса (no_matches)]
+  -> POST /search | body={"query": "dark ambient synth"}
+  <- HTTP 200 | status=no_matches, tracks=[]
+
+[6. Контролируемый отказ словаря (fallback)]
+  -> POST /search | body={"query": "мрачный синтезатор бас"}
+  <- HTTP 200 | status=fallback, tracks=['TRK-016', 'TRK-001', 'TRK-019']
+
+[7. Потеря сленгового запроса в fallback]
+  -> POST /search | body={"query": "тягучий подклад хоррор"}
+  <- HTTP 200 | status=fallback, tracks=[]

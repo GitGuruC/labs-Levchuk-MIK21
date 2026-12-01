@@ -1,0 +1,9 @@
+{"version": 2, "width": 100, "height": 30, "timestamp": 1796137502, "title": "Alpha Demonstrator Walkthrough (Lab 13)"}
+[0.0, "o", "$ python src/record_demo.py\r\n"]
+[0.0191, "o", "[1. Проверка состояния сервиса]\r\n  -> GET /health | body=null\r\n  <- HTTP 200 | status=healthy, model_updated=None\r\n\r\n"]
+[0.0716, "o", "[2. Штатный запрос со сленгом монтажёра]\r\n  -> POST /search | body={\"query\": \"тягучий подклад хоррор\"}\r\n  <- HTTP 200 | status=ok, tracks=['TRK-016', 'TRK-017', 'TRK-002']\r\n\r\n"]
+[0.125, "o", "[3. Выбор трека пользователем (HITL)]\r\n  -> POST /feedback | body={\"track_id\": \"TRK-016\", \"action\": \"select\", \"actor\": \"video_editor_demo\"}\r\n  <- HTTP 200 | status=recorded, model_updated=False\r\n\r\n"]
+[0.1779, "o", "[4. Ошибка ввода: пустая строка (HTTP 400)]\r\n  -> POST /search | body={\"query\": \"   \"}\r\n  <- HTTP 400 | status=error, tracks=[]\r\n\r\n"]
+[0.2307, "o", "[5. Неизвестный язык запроса (no_matches)]\r\n  -> POST /search | body={\"query\": \"dark ambient synth\"}\r\n  <- HTTP 200 | status=no_matches, tracks=[]\r\n\r\n"]
+[0.283, "o", "[6. Контролируемый отказ словаря (fallback)]\r\n  -> POST /search | body={\"query\": \"мрачный синтезатор бас\"}\r\n  <- HTTP 200 | status=fallback, tracks=['TRK-016', 'TRK-001', 'TRK-019']\r\n\r\n"]
+[0.3352, "o", "[7. Потеря сленгового запроса в fallback]\r\n  -> POST /search | body={\"query\": \"тягучий подклад хоррор\"}\r\n  <- HTTP 200 | status=fallback, tracks=[]\r\n\r\n"]
